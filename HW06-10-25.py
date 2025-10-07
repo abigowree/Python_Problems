@@ -135,9 +135,9 @@ def water_level(minutes):
     for i in range(minutes):
         level+=7
         level-=3
-        if level>100:
-            level=100
-        break
+    if level>100:
+        level=100
+        
     print(level)
 water_level(1)
 water_level(10)
